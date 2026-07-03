@@ -141,7 +141,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more informa
 
 ## 👤 Author
 
-**Sachin**  
+**Sachin D**  
 [![GitHub](https://img.shields.io/badge/GitHub-Sachin1817-181717?style=flat&logo=github)](https://github.com/Sachin1817)
 
 ---
